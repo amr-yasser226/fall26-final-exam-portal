@@ -1,0 +1,13 @@
+# Source workbooks contain student IDs. Never commit them.
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+~$*
+
+# Local tooling
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+screenshots/
