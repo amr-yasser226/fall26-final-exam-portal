@@ -54,6 +54,7 @@ data/schedule.json   The same course-level dataset as plain JSON
 ANNOUNCEMENT.md      Student announcement (generated; don't edit by hand)
 build_portal.py      Reads the workbook, validates it, writes the three files above
 verify_portal.py     Static and headless-browser checks of the build
+og-image.png         Link-preview image shown when the URL is shared in chats
 ```
 
 ## Updating the portal when the workbook changes
